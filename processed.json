@@ -1,1 +1,77 @@
-[]
+{
+  "files": {
+    "https://admission.ruet.ac.bd/notices/uploads/2026/02-12-26_Admission_Notice-2026-27_compressed-1-6349d0.pdf": {
+      "sha256": "32f1cd16443b1333274d8f320ccb440d2056a75558e69d782cf5d19cf66a9c32",
+      "etag": null,
+      "last_modified": "Mon, 07 Dec 2026 11:00:55 GMT",
+      "checked_at": "2026-12-18T18:42:18.881071+00:00"
+    },
+    "https://www.bup.edu.bd/public/upload/news/20261215_1797322189.pdf": {
+      "sha256": "309f27189d6cfbb62cb0c725e61eaff8ca8113a2cf309a731e45fa2d439397a7",
+      "etag": "\"6b2db-662a7ae9dd9ae\"",
+      "last_modified": "Tue, 15 Dec 2026 08:09:48 GMT",
+      "checked_at": "2026-12-18T18:42:24.735800+00:00"
+    },
+    "https://www.bup.edu.bd/public/upload/news/20261214_1797230953.pdf": {
+      "sha256": "ca409fedd33bfdda79bc350595167d7b27a7a1ef31b39d6003201f7340b77af4",
+      "etag": "\"c1d6c-66292708e3f7f\"",
+      "last_modified": "Mon, 14 Dec 2026 06:49:13 GMT",
+      "checked_at": "2026-12-18T18:42:26.861878+00:00"
+    },
+    "https://www.bup.edu.bd/public/upload/news/20261214_1797230902.pdf": {
+      "sha256": "7762a1c3c9e248e77d2ecd48af61d52ad19baf638e25f5bd23adfe10a7c0f180",
+      "etag": "\"de0f1-662926d8b1fe0\"",
+      "last_modified": "Mon, 14 Dec 2026 06:48:22 GMT",
+      "checked_at": "2026-12-18T18:42:28.779085+00:00"
+    },
+    "https://www.bup.edu.bd/public/upload/news/20261209_1796803789.pdf": {
+      "sha256": "f46bd558f520236411356ec3d25e07158e379d31be87db077a7a73538abca293",
+      "etag": "\"348c4-6622efba115de\"",
+      "last_modified": "Wed, 09 Dec 2026 08:09:49 GMT",
+      "checked_at": "2026-12-18T18:42:30.720670+00:00"
+    },
+    "https://www.bup.edu.bd/public/upload/news/20261209_1796789732.pdf": {
+      "sha256": "e20da20229bbea91f7367a59717d99654ca0b1493dcf3326e7b4f31cd4efdf56",
+      "etag": "\"5c09a2-6622bb5b8da50\"",
+      "last_modified": "Wed, 09 Dec 2026 04:15:32 GMT",
+      "checked_at": "2026-12-18T18:42:33.280953+00:00"
+    },
+    "https://www.bup.edu.bd/public/upload/news/20261208_1796730349.pdf": {
+      "sha256": "5bc0cf8d544c393d2f28a2b874c84b1221da49998ee09fbfceb27d3a5d5299d0",
+      "etag": "\"4d346-6621de239ee75\"",
+      "last_modified": "Tue, 08 Dec 2026 11:45:49 GMT",
+      "checked_at": "2026-12-18T18:42:35.204162+00:00"
+    },
+    "https://www.bup.edu.bd/public/upload/news/20261201_1796105837.pdf": {
+      "sha256": "ebae39087c475f1f428219cfbc42d33a31d245f197a595d551defa1f402f3686",
+      "etag": "\"b8a4-661a4d63bedf1\"",
+      "last_modified": "Wed, 02 Dec 2026 11:20:57 GMT",
+      "checked_at": "2026-12-18T18:42:39.226547+00:00"
+    },
+    "https://www.bup.edu.bd/public/upload/news/20261130_1796035105.pdf": {
+      "sha256": "f109c4bf7fc7051be150fc93fc3523e80794b06e1bfb2ef63341f2ed149b9f2a",
+      "etag": "\"20b052-661a4d63a6b3a\"",
+      "last_modified": "Wed, 02 Dec 2026 11:20:56 GMT",
+      "checked_at": "2026-12-18T18:42:41.794036+00:00"
+    },
+    "https://www.bup.edu.bd/public/upload/news/20261130_1796016696.pdf": {
+      "sha256": "934308e1e974138ba573786513dbd725acedbbbef33d6e6ff2d0956ebbd3af44",
+      "etag": "\"d4b9e-661a4d6367f55\"",
+      "last_modified": "Wed, 02 Dec 2026 11:20:56 GMT",
+      "checked_at": "2026-12-18T18:42:43.698989+00:00"
+    },
+    "https://www.butex.edu.bd/wp-content/uploads/2024/01/Academic-Regulations_0001.pdf": {
+      "sha256": "caa58e68e3fa56a25acf0c93945fc67db507ced85bbe2cb810ab83860c8f3030",
+      "etag": null,
+      "last_modified": "Sun, 14 Jan 2024 06:04:42 GMT",
+      "checked_at": "2026-12-18T18:42:48.871173+00:00"
+    },
+    "https://www.butex.edu.bd/wp-content/uploads/2026/11/20261119_%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF.pdf": {
+      "sha256": "b19907f36ad2662868d0846a4c006a21271239ec41d206ccc291eac4815418b5",
+      "etag": null,
+      "last_modified": "Thu, 19 Nov 2026 12:02:42 GMT",
+      "checked_at": "2026-12-18T18:42:50.599493+00:00"
+    }
+  },
+  "source_cursor": 11
+}
