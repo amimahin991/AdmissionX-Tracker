@@ -1,12 +1,4 @@
 {
-  "updated_at": "2026-12-18T17:39:10.693943+00:00",
-  "items": [
-    {
-      "university": "ঢাকা বিশ্ববিদ্যালয়",
-      "exam_name": "A ইউনিট",
-      "deadline": "2026-12-30",
-      "exam_date": "2027-01-15",
-      "application_status": "আবেদন চলছে"
-    }
-  ]
+  "updated_at": null,
+  "items": []
 }
