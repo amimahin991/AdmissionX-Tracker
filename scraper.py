@@ -29,7 +29,7 @@ SOURCES = [
     {"name": "বাংলাদেশ ইউনিভার্সিটি অব টেক্সটাইলস", "url": "https://newsite.butex.edu.bd/admission_new/undergraduate-admission"},
     {"name": "এভিয়েশন অ্যান্ড অ্যারোস্পেস ইউনিভার্সিটি", "url": "https://admission.aaub.edu.bd/"},
     {"name": "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়", "url": "https://www.cuet.ac.bd/"},
-    {"name": "ঢাকা বিশ্ববিদ্যালয়", "url": "https://www.du.ac.bd/"},
+    {"name": "ঢাকা বিশ্ববিদ্যালয়", "url": "https://admission.eis.du.ac.bd/"},
     {"name": "রাজশাহী বিশ্ববিদ্যালয়", "url": "https://www.ru.ac.bd/"},
 ]
 
