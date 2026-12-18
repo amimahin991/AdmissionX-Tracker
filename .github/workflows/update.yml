@@ -20,14 +20,26 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - run: python scraper.py
+      - name: Run scraper
+        id: scrape
+        continue-on-error: true
+        run: python scraper.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
 
-      - name: Commit changes
+      - name: Commit generated data
+        if: always() && steps.scrape.outcome != 'skipped'
         run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
           git add data.json processed.json
-          git commit -m "auto update" || echo "no changes"
-          git push
+          if git diff --cached --quiet; then
+            echo "No generated data changes"
+          else
+            git commit -m "auto update"
+            git push
+          fi
+
+      - name: Report scraper errors
+        if: steps.scrape.outcome == 'failure'
+        run: exit 1
