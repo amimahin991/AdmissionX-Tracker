@@ -82,7 +82,7 @@
       "sha256": "658317a2b398d72505a8ab67d7298036a299ceaededdd518faa7d640d880112e",
       "etag": null,
       "last_modified": "Wed, 04 Nov 2026 06:09:49 GMT",
-      "checked_at": "2026-12-18T18:49:01.357116+00:00"
+      "checked_at": "2026-12-18T18:53:59.477136+00:00"
     },
     "https://juadmission.org/circular/JU_Admission_Circular_2026-27.pdf": {
       "sha256": "943e841667ab7c7bafe55580f074ed51a5a019c96359d459f836b6578b235f11",
@@ -95,6 +95,12 @@
       "etag": "\"3f04b-661a4fd3c67be\"",
       "last_modified": "Wed, 02 Dec 2026 11:31:51 GMT",
       "checked_at": "2026-12-18T18:49:28.293043+00:00"
+    },
+    "https://www.bup.edu.bd/public/upload/news/20261206_1796531019.pdf": {
+      "sha256": "aea211292045d91c496df94a9b89cf76c09dfe0dd938e477c025b271265b1d7a",
+      "etag": "\"5c3210-661ef793aa9d2\"",
+      "last_modified": "Sun, 06 Dec 2026 04:23:39 GMT",
+      "checked_at": "2026-12-18T18:53:35.589683+00:00"
     }
   },
   "source_cursor": 7
