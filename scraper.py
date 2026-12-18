@@ -15,7 +15,10 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (AdmissionX-Tracker)"}
 
 # নিজের পছন্দের বিশ্ববিদ্যালয়ের সার্কুলার/নোটিশ পেজের URL এখানে দিন
 SOURCES = [
-    "https://example-university.ac.bd/circulars",
+    "https://admission.juniv.edu/",
+    "https://admission.jnu.ac.bd/",
+    "https://www.buet.ac.bd/",
+    "https://acas.edu.bd/",
 ]
 
 MAX_PDFS_PER_RUN = 5
