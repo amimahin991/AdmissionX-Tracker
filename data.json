@@ -1,6 +1,70 @@
 {
-  "updated_at": "2026-12-18T18:42:58.206158+00:00",
-  "items": [],
+  "updated_at": "2026-12-18T18:49:33.507837+00:00",
+  "items": [
+    {
+      "university": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+      "exam_name": "A ইউনিট",
+      "deadline": "2026-12-15",
+      "exam_date": null,
+      "application_status": "open",
+      "circular_url": "https://juadmission.org/circular/JU_Admission_Circular_2026-27.pdf",
+      "checked_at": "2026-12-18T18:49:12.712440+00:00"
+    },
+    {
+      "university": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+      "exam_name": "B ইউনিট",
+      "deadline": "2026-12-15",
+      "exam_date": null,
+      "application_status": "open",
+      "circular_url": "https://juadmission.org/circular/JU_Admission_Circular_2026-27.pdf",
+      "checked_at": "2026-12-18T18:49:12.712469+00:00"
+    },
+    {
+      "university": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+      "exam_name": "C ইউনিট",
+      "deadline": "2026-12-15",
+      "exam_date": null,
+      "application_status": "open",
+      "circular_url": "https://juadmission.org/circular/JU_Admission_Circular_2026-27.pdf",
+      "checked_at": "2026-12-18T18:49:12.712478+00:00"
+    },
+    {
+      "university": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+      "exam_name": "C1 ইউনিট",
+      "deadline": "2026-12-15",
+      "exam_date": null,
+      "application_status": "open",
+      "circular_url": "https://juadmission.org/circular/JU_Admission_Circular_2026-27.pdf",
+      "checked_at": "2026-12-18T18:49:12.712486+00:00"
+    },
+    {
+      "university": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+      "exam_name": "D ইউনিট",
+      "deadline": "2026-12-15",
+      "exam_date": null,
+      "application_status": "open",
+      "circular_url": "https://juadmission.org/circular/JU_Admission_Circular_2026-27.pdf",
+      "checked_at": "2026-12-18T18:49:12.712492+00:00"
+    },
+    {
+      "university": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+      "exam_name": "E ইউনিট",
+      "deadline": "2026-12-15",
+      "exam_date": null,
+      "application_status": "open",
+      "circular_url": "https://juadmission.org/circular/JU_Admission_Circular_2026-27.pdf",
+      "checked_at": "2026-12-18T18:49:12.712502+00:00"
+    },
+    {
+      "university": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
+      "exam_name": "আইবিএ-জেইউ",
+      "deadline": "2026-12-15",
+      "exam_date": null,
+      "application_status": "open",
+      "circular_url": "https://juadmission.org/circular/JU_Admission_Circular_2026-27.pdf",
+      "checked_at": "2026-12-18T18:49:12.712508+00:00"
+    }
+  ],
   "last_run_status": "partial",
-  "last_run_error_count": 6
+  "last_run_error_count": 4
 }

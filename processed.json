@@ -71,7 +71,31 @@
       "etag": null,
       "last_modified": "Thu, 19 Nov 2026 12:02:42 GMT",
       "checked_at": "2026-12-18T18:42:50.599493+00:00"
+    },
+    "https://www.du.ac.bd/forms/Research_Integrity_Framework.pdf": {
+      "sha256": "308a0b5815eb3dd29a0fac73a117a46afa29236ef51551076a205a66f20e3b38",
+      "etag": "\"6abb5c56-2ed13\"",
+      "last_modified": "Tue, 29 Sep 2026 06:36:06 GMT",
+      "checked_at": "2026-12-18T18:48:56.062988+00:00"
+    },
+    "https://ssl.du.ac.bd/storage/private/assets/images/file/6a1fffcd-171e-4781-a3ed-3e6cc76f0800.pdf": {
+      "sha256": "658317a2b398d72505a8ab67d7298036a299ceaededdd518faa7d640d880112e",
+      "etag": null,
+      "last_modified": "Wed, 04 Nov 2026 06:09:49 GMT",
+      "checked_at": "2026-12-18T18:49:01.357116+00:00"
+    },
+    "https://juadmission.org/circular/JU_Admission_Circular_2026-27.pdf": {
+      "sha256": "943e841667ab7c7bafe55580f074ed51a5a019c96359d459f836b6578b235f11",
+      "etag": "\"3b95c259279dd1:0\"",
+      "last_modified": "Sat, 21 Nov 2026 08:27:29 GMT",
+      "checked_at": "2026-12-18T18:49:09.849181+00:00"
+    },
+    "https://bup.edu.bd/storage/app/public/media/form/1768457186.pdf": {
+      "sha256": "a2ecb22da45736d3424a0c6b08b6240cd435a050a9117d417176ac9c7eb44d4f",
+      "etag": "\"3f04b-661a4fd3c67be\"",
+      "last_modified": "Wed, 02 Dec 2026 11:31:51 GMT",
+      "checked_at": "2026-12-18T18:49:28.293043+00:00"
     }
   },
-  "source_cursor": 11
+  "source_cursor": 7
 }
