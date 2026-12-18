@@ -4,6 +4,7 @@ import json
 import os
 import re
 import sys
+import time
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse
@@ -146,12 +147,29 @@ def ask_gemini(text):
         "contents": [{"parts": [{"text": PROMPT + text}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0},
     }
-    response = requests.post(
-        url,
-        headers={"x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json"},
-        json=body,
-        timeout=120,
-    )
+    response = None
+    for attempt in range(3):
+        try:
+            response = requests.post(
+                url,
+                headers={"x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json"},
+                json=body,
+                timeout=120,
+            )
+        except requests.RequestException:
+            if attempt == 2:
+                raise
+            delay = 2 ** attempt
+            print(f"[Gemini retry] request failed; waiting {delay}s", file=sys.stderr)
+            time.sleep(delay)
+            continue
+
+        if response.status_code not in {429, 500, 502, 503, 504} or attempt == 2:
+            break
+        delay = 2 ** attempt
+        print(f"[Gemini retry] HTTP {response.status_code}; waiting {delay}s", file=sys.stderr)
+        time.sleep(delay)
+
     if not response.ok:
         try:
             detail = response.json().get("error", {}).get("message", "")
