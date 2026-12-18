@@ -12,7 +12,7 @@ import pdfplumber
 import requests
 
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AdmissionX-Tracker/1.0)"}
 
 # Official admission or notice pages linked by the dashboard.
@@ -152,8 +152,18 @@ def ask_gemini(text):
         json=body,
         timeout=120,
     )
-    response.raise_for_status()
-    raw = response.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+    if not response.ok:
+        try:
+            detail = response.json().get("error", {}).get("message", "")
+        except (ValueError, AttributeError):
+            detail = response.text
+        raise RuntimeError(
+            f"Gemini API returned HTTP {response.status_code}: {detail[:500]}"
+        )
+    try:
+        raw = response.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+    except (KeyError, IndexError, TypeError) as error:
+        raise ValueError(f"Gemini returned no text candidate: {response.text[:500]}") from error
     marker = chr(96) * 3
     raw = re.sub(rf"^{marker}(?:json)?|{marker}$", "", raw).strip()
     result = json.loads(raw)
