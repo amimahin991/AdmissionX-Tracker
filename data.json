@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T18:44:56.273160+00:00",
+  "updated_at": "2026-12-21T01:17:04.941012+00:00",
   "items": [
     {
       "university": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়",
@@ -66,5 +66,5 @@
     }
   ],
   "last_run_status": "partial",
-  "last_run_error_count": 1
+  "last_run_error_count": 2
 }
