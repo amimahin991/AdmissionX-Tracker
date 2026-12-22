@@ -101,6 +101,12 @@
       "etag": "\"5c3210-661ef793aa9d2\"",
       "last_modified": "Sun, 06 Dec 2026 04:23:39 GMT",
       "checked_at": "2026-12-18T18:53:35.589683+00:00"
+    },
+    "https://www.bup.edu.bd/public/upload/news/20261221_1797842868.pdf": {
+      "sha256": "14f20e86930ad10426e87c6867d36501c1c3820a8a6f53842e06cbc658499422",
+      "etag": "\"b245b-66320e9840e7e\"",
+      "last_modified": "Mon, 21 Dec 2026 08:47:48 GMT",
+      "checked_at": "2026-12-22T12:51:31.946424+00:00"
     }
   },
   "source_cursor": 7
